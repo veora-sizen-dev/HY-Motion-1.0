@@ -15,7 +15,7 @@ from typing import Any
 from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("hy-motion-1.0")
-PACKAGE_ROOT = Path(__file__).resolve().parents[3]
+PACKAGE_ROOT = Path(__file__).resolve().parents[4]
 REPO_ROOT = Path(os.getenv("HY_MOTION_REPO_ROOT", str(PACKAGE_ROOT))).expanduser().resolve()
 MODEL_PYTHON = os.getenv("HY_MOTION_PYTHON", sys.executable)
 OUTPUT_ROOT = Path(os.getenv("HY_MOTION_OUTPUT_DIR", str(REPO_ROOT / "output" / "mcp"))).expanduser().resolve()
