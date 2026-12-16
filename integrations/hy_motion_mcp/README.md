@@ -53,7 +53,7 @@ This plugin generates motion data; it does not yet retarget arbitrary rigs or im
 
 ## License and territory
 
-HY-Motion is governed by the Tencent HY-Motion 1.0 Community License Agreement in the repository root (`License.txt`), not an OSI open-source license. The agreement excludes the EU, UK and South Korea from its Territory; Algeria is not among those excluded regions. It includes use restrictions and distribution obligations. The >1 million monthly-active-user clause requires a separate Tencent license. Review the full agreement before commercial deployment or redistribution.
+HY-Motion is governed by the Tencent HY-Motion 1.0 Community License Agreement in the repository root (`License.txt`), not an OSI open-source license. The agreement defines its Territory as worldwide except the EU, UK and South Korea; Algeria is not among those excluded regions. It includes use restrictions and distribution obligations. Its additional commercial-terms clause requires a separate Tencent license if, on the model release date (30 December 2025), the licensee's total products and services exceeded 1 million monthly active users in the preceding calendar month. Review the full agreement and obtain legal advice before commercial deployment or redistribution.
 
 Do not bundle model weights in this plugin. When distributing Tencent HY-Motion 1.0 Works, include the full upstream agreement and the required Notice file. The plugin source does not grant rights to the model or weights.
 
