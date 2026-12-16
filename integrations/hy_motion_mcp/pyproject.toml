@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hy-motion-mcp"
+version = "0.1.0"
+description = "MCP adapter for Tencent HY-Motion 1.0 text-to-3D human motion generation."
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2.0,<2.0.0"]
+
+[project.scripts]
+hy-motion-mcp = "hymotion_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
