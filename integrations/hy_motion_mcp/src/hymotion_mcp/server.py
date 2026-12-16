@@ -156,8 +156,12 @@ def generate_human_motion(
                 "Set HY_MOTION_ALLOW_LOW_VRAM=1 to attempt at your own risk."
             )
 
-    output_dir = _safe_output_dir(output_subdir)
+    output_base = _safe_output_dir(output_subdir)
     job_id = uuid.uuid4().hex[:12]
+    output_dir = (output_base / job_id).resolve()
+    if output_base.resolve() not in output_dir.parents:
+        raise ValueError("Invalid job output directory")
+    output_dir.mkdir(parents=True, exist_ok=False)
     frames = max(30, int(round(float(duration_seconds) * 30)))
     before = {p.resolve() for p in output_dir.rglob("*") if p.is_file()}
 
